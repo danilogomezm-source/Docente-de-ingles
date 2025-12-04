@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docente de Inglés · Condoto, Chocó</title>
+  <style>
+    :root{
+      --bg:#0b1120;
+      --panel:#11182c;
+      --ink:#ffffff;
+      --accent:#1e3a8a; /* Azul marino */
+      --accent-light:#3b5ccc;
+      --border:#1f2942;
+    }
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+    header{
+      position:sticky;
+      top:0;
+      background:rgba(11,17,32,.9);
+      border-bottom:1px solid var(--border);
+      backdrop-filter:blur(10px);
+      z-index:999;
+    }
+    header .nav{
+      max-width:1200px;
+      margin:auto;
+      padding:1rem 1.5rem;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header .brand{
+      font-weight:600;
+      font-size:1.1rem;
+    }
+    header nav a{
+      color:var(--ink);
+      margin-left:1.5rem;
+      text-decoration:none;
+      font-size:.95rem;
+    }
+    .menu-toggle{
+      display:none;
+      font-size:1.5rem;
+      cursor:pointer;
+    }
+    /* Mobile menu */
+    @media(max-width:800px){
+      header nav{
+        display:none;
+        flex-direction:column;
+        background:var(--panel);
+        padding:1rem;
+      }
+      header nav a{
+        margin:0.5rem 0;
+      }
+      .menu-toggle{
+        display:block;
+      }
+    }
+    /* HERO */
+    .hero{
+      text-align:center;
+      padding:6rem 1.5rem;
+      max-width:900px;
+      margin:auto;
+    }
+    .badge{
+      display:inline-block;
+      padding:.35rem .75rem;
+      background:var(--accent);
+      border-radius:6px;
+      font-size:.9rem;
+      margin-bottom:1rem;
+    }
+    .hero h1{
+      font-size:2.6rem;
+      margin:0 0 1rem;
+      line-height:1.2;
+    }
+    .hero p{
+      opacity:.85;
+      font-size:1.1rem;
+      margin-bottom:2rem;
+    }
+    .btn{
+      padding:.8rem 1.4rem;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      display:inline-block;
+      margin:.3rem;
+    }
+    .btn-primary{
+      background:var(--accent);
+      color:var(--ink);
+    }
+    .btn-secondary{
+      background:var(--accent-light);
+      color:white;
+    }
+    /* SECTIONS */
+    section{
+      padding:4rem 1.5rem;
+      max-width:1200px;
+      margin:auto;
+    }
+    section h2{
+      font-size:2rem;
+      margin-bottom:1rem;
+    }
+    section p{
+      opacity:.85;
+      max-width:700px;
+    }
+    /* SERVICES */
+    .services-grid{
+      margin-top:2.5rem;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+      gap:1.5rem;
+    }
+    .card{
+      background:var(--panel);
+      padding:1.5rem;
+      border-radius:12px;
+      border:1px solid var(--border);
+    }
+    .card h3{
+      margin-top:0;
+    }
+    /* Metodología */
+    .steps{
+      margin-top:2rem;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+      gap:1.5rem;
+    }
+    .step{
+      background:var(--panel);
+      padding:1.5rem;
+      border-radius:12px;
+      border:1px solid var(--border);
+    }
+    .step span{
+      font-size:2rem;
+      color:var(--accent-light);
+      font-weight:700;
+    }
+    /* CLIENTES */
+    .logo-row{
+      display:flex;
+      gap:2rem;
+      margin-top:2rem;
+      flex-wrap:wrap;
+    }
+    .logo{
+      width:120px;
+      height:50px;
+      background:var(--panel);
+      border:1px solid var(--border);
+      border-radius:6px;
+    }
+    /* CONTACTO */
+    form{
+      margin-top:2rem;
+      display:grid;
+      gap:1rem;
+      max-width:500px;
+    }
+    input, textarea, select{
+      padding:.8rem;
+      border-radius:6px;
+      border:1px solid var(--border);
+      background:#f5f7fa;
+    }
+    textarea{
+      resize:vertical;
+      min-height:120px;
+    }
+    footer{
+      text-align:center;
+      padding:2rem;
+      opacity:.6;
+      font-size:.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">Docente de Inglés · Condoto, Chocó</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+      <a href="#servicios">Servicios</a>
+      <a href="#metodologia">Metodología</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="badge">Clases personalizadas · Niños y adultos</div>
+  <h1>Enseñanza de inglés conversacional y avanzado para todo público</h1>
+  <p>Apoyo académico, preparación para entrevistas, fortalecimiento comunicativo y clases adaptadas a cada necesidad. Enfoque profesional, académico y cálido.</p>
+
+  <a href="#contacto" class="btn btn-primary">Solicitar información</a>
+  <a href="#servicios" class="btn btn-secondary">Agendar clase</a>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <p>Programas diseñados para potenciar tu comunicación en inglés, desde lo básico hasta niveles avanzados.</p>
+
+  <div class="services-grid">
+    <div class="card">
+      <h3>Inglés conversacional</h3>
+      <p>Clases enfocadas en fluidez, vocabulario práctico y confianza para hablar.</p>
+    </div>
+
+    <div class="card">
+      <h3>Inglés avanzado para niños y adultos</h3>
+      <p>Refuerzo académico, comprensión profunda y desarrollo de habilidades comunicativas.</p>
+    </div>
+
+    <div class="card">
+      <h3>Clases personalizadas 1:1</h3>
+      <p>Sesiones adaptadas a tus metas: estudio, trabajo o viajes.</p>
+    </div>
+
+    <div class="card">
+      <h3>Preparación para entrevistas</h3>
+      <p>Prácticas reales, vocabulario técnico y simulación de entrevistas.</p>
+    </div>
+  </div>
+</section>
+
+<section id="metodologia">
+  <h2>Cómo trabajo</h2>
+  <p>Metodología clara, práctica y enfocada en resultados para que avances de forma constante.</p>
+
+  <div class="steps">
+    <div class="step">
+      <span>1</span>
+      <h3>Diagnóstico inicial</h3>
+      <p>Evaluación de nivel, objetivos y estilo de aprendizaje.</p>
+    </div>
+
+    <div class="step">
+      <span>2</span>
+      <h3>Plan personalizado</h3>
+      <p>Diseño de sesiones adaptadas a tus metas específicas.</p>
+    </div>
+
+    <div class="step">
+      <span>3</span>
+      <h3>Práctica guiada</h3>
+      <p>Clases activas y dinámicas con enfoque comunicativo.</p>
+    </div>
+
+    <div class="step">
+      <span>4</span>
+      <h3>Seguimiento continuo</h3>
+      <p>Retroalimentación, ajustes y acompañamiento constante.</p>
+    </div>
+  </div>
+</section>
+
+<section id="clientes">
+  <h2>Clientes y experiencia</h2>
+  <p>He trabajado con estudiantes de diferentes edades, instituciones educativas y personas interesadas en mejorar su nivel de inglés para estudios o trabajo.</p>
+
+  <div class="logo-row">
+    <div class="logo"></div>
+    <div class="logo"></div>
+    <div class="logo"></div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Puedes escribirme directamente o enviarme un mensaje para coordinar tu clase.</p>
+
+  <p><strong>Email:</strong> <a href="mailto:dagomo201-1989@hotmail.com" style="color:var(--accent-light);">dagomo201-1989@hotmail.com</a></p>
+  <p><strong>WhatsApp:</strong> <a href="https://wa.me/573162523725" style="color:var(--accent-light);" target="_blank">Enviar mensaje</a></p>
+
+  <form>
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu email" required>
+    <select required>
+      <option value="">Tipo de servicio</option>
+      <option>Inglés conversacional</option>
+      <option>Avanzado niños/adultos</option>
+      <option>Clases personalizadas</option>
+      <option>Preparación para entrevistas</option>
+    </select>
+    <textarea placeholder="Cuéntame qué necesitas..."></textarea>
+    <button class="btn btn-primary" type="submit">Enviar</button>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  © 2025 · Docente de Inglés · Condoto, Chocó
+</footer>
+
+<script>
+  function toggleMenu(){
+    const menu = document.getElementById("navMenu");
+    menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.onclick=function(e){
+      e.preventDefault();
+      const target=document.querySelector(this.getAttribute("href"));
+      target.scrollIntoView({behavior:"smooth"});
+    }
+  });
+</script>
+
+</body>
+</html>
